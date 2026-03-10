@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "SPECTRA-X1: Proprietary POV Acquisition Rig for Embodied AI"
+message: "If you reference this hardware system, please cite it as below."
+type: software
+authors:
+  - name: "Robot Flow Labs"
+    website: "https://robotflowlabs.com"
+repository-code: "https://github.com/Robot-Flow-Labs/spectra-x1"
+url: "https://robotflowlabs.com"
+keywords:
+  - embodied-ai
+  - pov-capture
+  - sensor-fusion
+  - computer-vision
+  - robotics
+license: Proprietary
+date-released: "2026-01-01"
